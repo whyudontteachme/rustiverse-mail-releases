@@ -7,10 +7,10 @@ addresses are permanent until you delete them, and one account can own many addr
 
 ## Download
 
-Latest release: **v0.2.7**
+Latest release: **v0.2.8**
 
-- **Windows (x64):** [rustiverse-mail-v0.2.7-windows-x64-setup.exe](https://github.com/whyudontteachme/rustiverse-mail-releases/releases/download/v0.2.7/rustiverse-mail-v0.2.7-windows-x64-setup.exe)
-- **Android:** [rustiverse-mail-v0.2.7-android.apk](https://github.com/whyudontteachme/rustiverse-mail-releases/releases/download/v0.2.7/rustiverse-mail-v0.2.7-android.apk)
+- **Windows (x64):** [rustiverse-mail-v0.2.8-windows-x64-setup.exe](https://github.com/whyudontteachme/rustiverse-mail-releases/releases/download/v0.2.8/rustiverse-mail-v0.2.8-windows-x64-setup.exe)
+- **Android:** [rustiverse-mail-v0.2.8-android.apk](https://github.com/whyudontteachme/rustiverse-mail-releases/releases/download/v0.2.8/rustiverse-mail-v0.2.8-android.apk)
 - **Webmail (no install):** https://mail.rustiverse.my.id
 
 The Windows installer is unsigned, so SmartScreen may warn on first run.
